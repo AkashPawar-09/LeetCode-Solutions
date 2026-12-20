@@ -11,6 +11,7 @@ My accepted LeetCode solutions, one folder per problem.
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -25,6 +26,7 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Math
 | Problem Name | Difficulty |
