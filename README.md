@@ -12,6 +12,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
@@ -29,6 +30,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -62,4 +64,5 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->
