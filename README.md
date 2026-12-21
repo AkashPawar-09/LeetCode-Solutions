@@ -14,6 +14,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2104-sum-of-subarray-ranges](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -33,6 +34,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,6 +45,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
