@@ -32,6 +32,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +41,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -51,6 +53,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -65,4 +68,12 @@ My accepted LeetCode solutions, one folder per problem.
 | ------- | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
