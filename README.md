@@ -26,6 +26,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0520-detect-capital](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
