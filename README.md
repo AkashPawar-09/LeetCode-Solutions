@@ -9,6 +9,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -20,6 +21,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -83,6 +85,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0905-sort-array-by-parity](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
