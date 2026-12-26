@@ -16,6 +16,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2256-minimum-average-difference](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -102,4 +103,8 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
