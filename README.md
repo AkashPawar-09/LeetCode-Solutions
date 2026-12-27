@@ -73,6 +73,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -110,4 +111,16 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
