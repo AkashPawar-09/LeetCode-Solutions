@@ -41,6 +41,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2255-count-prefixes-of-a-given-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2309-greatest-english-letter-in-upper-and-lower-case/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
@@ -53,6 +54,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2309-greatest-english-letter-in-upper-and-lower-case/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
