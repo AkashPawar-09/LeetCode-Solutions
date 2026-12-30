@@ -12,6 +12,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [0905-sort-array-by-parity](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1816-truncate-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1816-truncate-sentence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -37,6 +38,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [1816-truncate-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1816-truncate-sentence/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -50,6 +52,7 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2103-rings-and-rods](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2103-rings-and-rods/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
@@ -70,6 +73,7 @@ My accepted LeetCode solutions, one folder per problem.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
