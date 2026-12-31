@@ -139,4 +139,8 @@ My accepted LeetCode solutions, one folder per problem.
 | [0094-binary-tree-inorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
