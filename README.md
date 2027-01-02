@@ -35,6 +35,7 @@ My accepted LeetCode solutions, one folder per problem.
 | [0520-detect-capital](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1816-truncate-sentence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1816-truncate-sentence/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -51,6 +52,7 @@ My accepted LeetCode solutions, one folder per problem.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AkashPawar-09/LeetCode-Solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
